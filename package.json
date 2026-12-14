@@ -1,0 +1,43 @@
+{
+  "name": "restaurant-template",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "check": "tsc --noEmit && eslint",
+    "brand": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/brand.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.0",
+    "framer-motion": "^14.10.1",
+    "libphonenumber-js": "^1.13.15",
+    "lucide-react": "^1.70.0",
+    "next": "16.4.5",
+    "next-intl": "^4.14.9",
+    "qrcode.react": "^4.2.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "resend": "^6.37.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/turbopack": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.5",
+    "sharp": "^0.35.5",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5"
+  },
+  "description": "Restaurant website + admin template: online ordering, table booking, live order tracking, 13 languages, Stripe, PWA. Next.js 16, Supabase.",
+  "engines": {
+    "node": ">=22.18"
+  }
+}

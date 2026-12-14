@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Restaurant Template — website and admin for restaurants">
+  <defs>
+    <radialGradient id="g1" cx="12%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#c9331f" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#c9331f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="95%" cy="110%" r="65%">
+      <stop offset="0" stop-color="#e2a73b" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#e2a73b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".03"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="420" rx="28" fill="#14110f"/>
+  <rect width="1280" height="420" rx="28" fill="url(#g1)"/>
+  <rect width="1280" height="420" rx="28" fill="url(#g2)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".05">
+    <circle cx="1030" cy="210" r="120"/><circle cx="1030" cy="210" r="170"/><circle cx="1030" cy="210" r="220"/><circle cx="1030" cy="210" r="270"/>
+  </g>
+
+  <g font-family="Georgia, 'Playfair Display', serif" fill="#ffffff">
+    <rect x="80" y="92" width="64" height="4" fill="#e2a73b"/>
+    <text x="80" y="170" font-size="64" font-weight="700">Restaurant Template</text>
+    <text x="80" y="222" font-size="26" fill="#e2a73b" font-style="italic">Order online · Book a table · Run the kitchen</text>
+  </g>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#ffffff" fill-opacity=".72">
+    <text x="80" y="276">Website + restaurant admin. 13 languages, Stripe, installable app,</text>
+    <text x="80" y="304">live order tracking. Next.js 16 · React 19 · Supabase · Tailwind 4.</text>
+  </g>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">
+    <rect x="80" y="336" width="128" height="36" rx="18" fill="#c9331f"/>
+    <text x="144" y="359" text-anchor="middle" fill="#fff">No commission</text>
+    <rect x="220" y="336" width="112" height="36" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".3"/>
+    <text x="276" y="359" text-anchor="middle" fill="#fff">13 languages</text>
+    <rect x="344" y="336" width="112" height="36" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".3"/>
+    <text x="400" y="359" text-anchor="middle" fill="#fff">Mobile first</text>
+    <rect x="468" y="336" width="138" height="36" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".3"/>
+    <text x="537" y="359" text-anchor="middle" fill="#fff">Installable app</text>
+  </g>
+
+  <!-- phone mock-up -->
+  <g transform="translate(930 48)">
+    <rect width="200" height="324" rx="30" fill="#0d0b0a" stroke="#ffffff" stroke-opacity=".18" stroke-width="2"/>
+    <rect x="12" y="12" width="176" height="300" rx="20" fill="#1b2a22"/>
+    <text x="28" y="44" font-family="Georgia, serif" font-weight="700" font-size="14" fill="#fff">Your Restaurant</text>
+    <rect x="28" y="62" width="70" height="16" rx="8" fill="#ffffff" fill-opacity=".1"/>
+    <circle cx="38" cy="70" r="3" fill="#4ade80"/>
+    <text x="46" y="74" font-family="sans-serif" font-size="8" fill="#fff" fill-opacity=".8">Open now</text>
+    <text x="28" y="108" font-family="Georgia, serif" font-weight="700" font-size="20" fill="#fff">Homemade</text>
+    <text x="28" y="132" font-family="Georgia, serif" font-weight="700" font-size="20" fill="#e2a73b">cooking</text>
+    <rect x="28" y="150" width="144" height="30" rx="15" fill="#c9331f"/>
+    <text x="100" y="169" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="10" fill="#fff">Order for pickup</text>
+    <rect x="28" y="188" width="144" height="30" rx="15" fill="none" stroke="#fff" stroke-opacity=".4"/>
+    <text x="100" y="207" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="10" fill="#fff">Book a table</text>
+    <rect x="28" y="230" width="144" height="34" rx="10" fill="url(#card)"/>
+    <text x="38" y="245" font-family="Georgia, serif" font-weight="700" font-size="9" fill="#fff">Margherita</text>
+    <text x="38" y="257" font-family="sans-serif" font-size="7" fill="#fff" fill-opacity=".6">Tomato, mozzarella, basil</text>
+    <text x="142" y="251" font-family="Georgia, serif" font-weight="700" font-size="9" fill="#e2a73b" text-anchor="end">11 €</text>
+    <circle cx="160" cy="247" r="7" fill="#c9331f"/>
+    <text x="160" y="250" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="10" fill="#fff">+</text>
+    <rect x="12" y="282" width="176" height="30" fill="#14110f" fill-opacity=".9"/>
+    <rect x="132" y="282" width="56" height="30" fill="#c9331f"/>
+    <text x="160" y="301" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="8" fill="#fff">Order</text>
+  </g>
+</svg>
