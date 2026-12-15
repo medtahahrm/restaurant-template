@@ -35,7 +35,7 @@ You need [Node.js 22.18 or newer](https://nodejs.org). Nothing else: without a d
 starts in **demo mode** with a starter menu, so you can click around straight away.
 
 ```bash
-git clone https://github.com/<you>/<your-copy>.git my-restaurant
+m.git my-restaurant
 cd my-restaurant
 npm install
 npm run dev
